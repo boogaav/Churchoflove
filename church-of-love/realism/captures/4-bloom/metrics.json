@@ -1,0 +1,252 @@
+{
+ "rl": "1234",
+ "tier": "high",
+ "views": {
+  "desktop": {
+   "errors": [],
+   "seat": {
+    "calls": 245,
+    "triangles": 257025,
+    "glCalls": 1298,
+    "glTriangles": 1690119,
+    "ms": null
+   },
+   "front": {
+    "calls": 171,
+    "triangles": 161611,
+    "glCalls": 1213,
+    "glTriangles": 1552537,
+    "ms": null
+   },
+   "pews": {
+    "calls": 245,
+    "triangles": 301914,
+    "glCalls": 1268,
+    "glTriangles": 1692456,
+    "ms": null
+   },
+   "choir": {
+    "calls": 116,
+    "triangles": 117625,
+    "glCalls": 1192,
+    "glTriangles": 1545883,
+    "ms": null
+   },
+   "windowclose": {
+    "calls": 54,
+    "triangles": 82232,
+    "glCalls": 358,
+    "glTriangles": 393894,
+    "ms": null
+   },
+   "garden": {
+    "calls": 127,
+    "triangles": 745934,
+    "glCalls": 267,
+    "glTriangles": 1369660,
+    "ms": null
+   },
+   "realism": {
+    "tier": "high",
+    "started": true,
+    "passes": [
+     {
+      "id": "p1",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     },
+     {
+      "id": "p2",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     },
+     {
+      "id": "p3",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     },
+     {
+      "id": "p4",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     }
+    ],
+    "log": [
+     "p1 ready in 0 ms",
+     "p2 ready in 0 ms",
+     "p3 ready in 0 ms",
+     "p4 ready in 0 ms"
+    ]
+   },
+   "altar": {
+    "calls": 127,
+    "triangles": 122317,
+    "glCalls": 1144,
+    "glTriangles": 1499035,
+    "ms": null
+   },
+   "altarclose": {
+    "calls": 83,
+    "triangles": 81375,
+    "glCalls": 1091,
+    "glTriangles": 1440885,
+    "ms": null
+   },
+   "pewclose": {
+    "calls": 78,
+    "triangles": 95200,
+    "glCalls": 1095,
+    "glTriangles": 1466182,
+    "ms": null
+   },
+   "window": {
+    "calls": 160,
+    "triangles": 112515,
+    "glCalls": 464,
+    "glTriangles": 400513,
+    "ms": null
+   },
+   "wall": {
+    "calls": 146,
+    "triangles": 157563,
+    "glCalls": 1197,
+    "glTriangles": 1589361,
+    "ms": null
+   },
+   "gardenclose": {
+    "calls": 40,
+    "triangles": 472382,
+    "glCalls": 180,
+    "glTriangles": 1096108,
+    "ms": null
+   }
+  },
+  "mobile": {
+   "errors": [],
+   "seat": {
+    "calls": 242,
+    "triangles": 250773,
+    "glCalls": 1295,
+    "glTriangles": 1683867,
+    "ms": null
+   },
+   "front": {
+    "calls": 180,
+    "triangles": 179775,
+    "glCalls": 1222,
+    "glTriangles": 1570701,
+    "ms": null
+   },
+   "pews": {
+    "calls": 180,
+    "triangles": 205661,
+    "glCalls": 1203,
+    "glTriangles": 1596203,
+    "ms": null
+   },
+   "choir": {
+    "calls": 86,
+    "triangles": 95167,
+    "glCalls": 1162,
+    "glTriangles": 1523425,
+    "ms": null
+   },
+   "windowclose": {
+    "calls": 45,
+    "triangles": 75560,
+    "glCalls": 349,
+    "glTriangles": 387222,
+    "ms": null
+   },
+   "garden": {
+    "calls": 126,
+    "triangles": 745932,
+    "glCalls": 266,
+    "glTriangles": 1369658,
+    "ms": null
+   },
+   "realism": {
+    "tier": "high",
+    "started": true,
+    "passes": [
+     {
+      "id": "p1",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     },
+     {
+      "id": "p2",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     },
+     {
+      "id": "p3",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     },
+     {
+      "id": "p4",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     }
+    ],
+    "log": [
+     "p1 ready in 0 ms",
+     "p2 ready in 0 ms",
+     "p3 ready in 0 ms",
+     "p4 ready in 0 ms"
+    ]
+   },
+   "altar": {
+    "calls": 128,
+    "triangles": 124197,
+    "glCalls": 1145,
+    "glTriangles": 1500915,
+    "ms": null
+   },
+   "altarclose": {
+    "calls": 79,
+    "triangles": 80943,
+    "glCalls": 1087,
+    "glTriangles": 1440453,
+    "ms": null
+   },
+   "pewclose": {
+    "calls": 74,
+    "triangles": 91067,
+    "glCalls": 1091,
+    "glTriangles": 1462049,
+    "ms": null
+   },
+   "window": {
+    "calls": 150,
+    "triangles": 110685,
+    "glCalls": 454,
+    "glTriangles": 398683,
+    "ms": null
+   },
+   "wall": {
+    "calls": 136,
+    "triangles": 148017,
+    "glCalls": 1187,
+    "glTriangles": 1579815,
+    "ms": null
+   },
+   "gardenclose": {
+    "calls": 40,
+    "triangles": 472382,
+    "glCalls": 180,
+    "glTriangles": 1096108,
+    "ms": null
+   }
+  }
+ }
+}

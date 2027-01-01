@@ -1,0 +1,210 @@
+{
+ "rl": "1",
+ "tier": "high",
+ "views": {
+  "desktop": {
+   "errors": [],
+   "seat": {
+    "calls": 244,
+    "triangles": 256909,
+    "glCalls": 1297,
+    "glTriangles": 1690003,
+    "ms": null
+   },
+   "front": {
+    "calls": 170,
+    "triangles": 161495,
+    "glCalls": 1212,
+    "glTriangles": 1552421,
+    "ms": null
+   },
+   "pews": {
+    "calls": 244,
+    "triangles": 301798,
+    "glCalls": 1267,
+    "glTriangles": 1692340,
+    "ms": null
+   },
+   "choir": {
+    "calls": 115,
+    "triangles": 117509,
+    "glCalls": 1191,
+    "glTriangles": 1545767,
+    "ms": null
+   },
+   "windowclose": {
+    "calls": 53,
+    "triangles": 82116,
+    "glCalls": 357,
+    "glTriangles": 393778,
+    "ms": null
+   },
+   "garden": {
+    "calls": 126,
+    "triangles": 745818,
+    "glCalls": 266,
+    "glTriangles": 1369544,
+    "ms": null
+   },
+   "realism": {
+    "tier": "high",
+    "started": true,
+    "passes": [
+     {
+      "id": "p1",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     }
+    ],
+    "log": [
+     "p1 ready in 0 ms"
+    ]
+   },
+   "altar": {
+    "calls": 126,
+    "triangles": 122201,
+    "glCalls": 1143,
+    "glTriangles": 1498919,
+    "ms": null
+   },
+   "altarclose": {
+    "calls": 82,
+    "triangles": 81259,
+    "glCalls": 1090,
+    "glTriangles": 1440769,
+    "ms": null
+   },
+   "pewclose": {
+    "calls": 77,
+    "triangles": 95084,
+    "glCalls": 1094,
+    "glTriangles": 1466066,
+    "ms": null
+   },
+   "window": {
+    "calls": 159,
+    "triangles": 112399,
+    "glCalls": 463,
+    "glTriangles": 400397,
+    "ms": null
+   },
+   "wall": {
+    "calls": 145,
+    "triangles": 157447,
+    "glCalls": 1196,
+    "glTriangles": 1589245,
+    "ms": null
+   },
+   "gardenclose": {
+    "calls": 39,
+    "triangles": 472266,
+    "glCalls": 179,
+    "glTriangles": 1095992,
+    "ms": null
+   }
+  },
+  "mobile": {
+   "errors": [],
+   "seat": {
+    "calls": 241,
+    "triangles": 250657,
+    "glCalls": 1294,
+    "glTriangles": 1683751,
+    "ms": null
+   },
+   "front": {
+    "calls": 179,
+    "triangles": 179659,
+    "glCalls": 1221,
+    "glTriangles": 1570585,
+    "ms": null
+   },
+   "pews": {
+    "calls": 179,
+    "triangles": 205545,
+    "glCalls": 1202,
+    "glTriangles": 1596087,
+    "ms": null
+   },
+   "choir": {
+    "calls": 85,
+    "triangles": 95051,
+    "glCalls": 1161,
+    "glTriangles": 1523309,
+    "ms": null
+   },
+   "windowclose": {
+    "calls": 44,
+    "triangles": 75444,
+    "glCalls": 348,
+    "glTriangles": 387106,
+    "ms": null
+   },
+   "garden": {
+    "calls": 125,
+    "triangles": 745816,
+    "glCalls": 265,
+    "glTriangles": 1369542,
+    "ms": null
+   },
+   "realism": {
+    "tier": "high",
+    "started": true,
+    "passes": [
+     {
+      "id": "p1",
+      "on": true,
+      "ok": true,
+      "degraded": false
+     }
+    ],
+    "log": [
+     "p1 ready in 0 ms"
+    ]
+   },
+   "altar": {
+    "calls": 127,
+    "triangles": 124081,
+    "glCalls": 1144,
+    "glTriangles": 1500799,
+    "ms": null
+   },
+   "altarclose": {
+    "calls": 78,
+    "triangles": 80827,
+    "glCalls": 1086,
+    "glTriangles": 1440337,
+    "ms": null
+   },
+   "pewclose": {
+    "calls": 73,
+    "triangles": 90951,
+    "glCalls": 1090,
+    "glTriangles": 1461933,
+    "ms": null
+   },
+   "window": {
+    "calls": 149,
+    "triangles": 110569,
+    "glCalls": 453,
+    "glTriangles": 398567,
+    "ms": null
+   },
+   "wall": {
+    "calls": 135,
+    "triangles": 147901,
+    "glCalls": 1186,
+    "glTriangles": 1579699,
+    "ms": null
+   },
+   "gardenclose": {
+    "calls": 39,
+    "triangles": 472266,
+    "glCalls": 179,
+    "glTriangles": 1095992,
+    "ms": null
+   }
+  }
+ }
+}

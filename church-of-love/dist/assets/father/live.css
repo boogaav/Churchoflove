@@ -1,0 +1,16 @@
+.fatherLabel small{max-width:min(14em,43vw);margin-inline:auto;white-space:normal;text-wrap:balance}
+#liveFather{box-sizing:border-box;width:min(92vw,430px);max-height:min(83dvh,680px);overflow:auto;border:1px solid #a78249;border-radius:22px;padding:24px;background:#241a12;color:#fff2dd;font-family:var(--ui);box-shadow:0 12px 60px #120e0bb0}
+#liveFather::backdrop{background:#100b0780}
+#liveFather h2{font:600 1.7rem var(--display);margin:0 45px 4px 0}
+#liveFather p{margin:8px 0 16px;color:#dfcfb3;line-height:1.45}
+#liveFather .liveClose{position:absolute;right:13px;top:13px;background:transparent;color:#f3dfb7;border:0;font-size:24px}
+#liveFather button{cursor:pointer;min-height:44px;min-width:44px}
+#liveFather .actions,#liveFather form{display:flex;gap:8px;margin-top:12px}
+#liveFather .actions button,#liveFather form button{flex:1;border:1px solid #c69e59;background:#33291d;color:#ffe8bf;padding:9px 12px;font:700 1rem var(--ui);border-radius:14px}
+#liveFather .actions button:first-child,#liveFather form button{background:#e9ba66;color:#23180c}
+#liveFather button:disabled{opacity:.6;cursor:wait}
+#fatherLog{overflow-y:auto;max-height:32dvh;overscroll-behavior:contain}
+#fatherLog:empty{display:none}
+#fatherLog div{padding:10px 12px;margin:6px 0;border-radius:12px;line-height:1.4;background:#413124}
+#fatherLog div[data-role=user]{margin-left:16%;background:#5a4228}
+#liveFather form input{min-width:0;flex:4;color:#fff;background:#18110c;border:1px solid #856d4a;border-radius:12px;padding:10px;font-size:16px}
