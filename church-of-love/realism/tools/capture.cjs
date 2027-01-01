@@ -51,7 +51,9 @@ if(!process.argv.includes('--worker')){      // parent: deal views to workers, t
     await p.waitForFunction(()=>document.getElementById('loading').hidden,null,{timeout:180000});await p.waitForTimeout(800);
     if(!process.argv.includes('--ui'))await p.addStyleTag({content:'#app>*:not(#scene),body>*:not(#app){visibility:hidden!important}#app>*:not(#scene) *{visibility:hidden!important}'});
     for(const v of process.env.CAP_VIEWS.split(',')){const [hash,pose,act]=VIEWS[v];
-      await p.evaluate(([h,q])=>{window.__camPose=null;location.hash=h;window.__camPose=q;},[hash,pose]);await step(2);
+      await p.evaluate(([h,q])=>{window.__camPose=null;location.hash=h;window.__camPose=q;},[hash,pose]);
+      if(!pose){await p.evaluate(()=>{document.getElementById('app').style.height='90%';});await p.waitForTimeout(120);await p.evaluate(()=>{document.getElementById('app').style.height='';});await p.waitForTimeout(120);}   // a posed view leaves its lens behind; a resize makes the app set its own again
+      await step(2);
       if(act==='focus'){await p.evaluate(()=>__pew.garden.focus(0));await p.evaluate(()=>{for(let i=0;i<4;i++)__step(900);});}
       const m=await p.evaluate(()=>({...__pew.draw(),glCalls:__gl.c,glTriangles:Math.round(__gl.t)}));m.ms=null;
       if(frames){await step(1);const t=Date.now();await step(frames);m.ms=+((Date.now()-t)/frames).toFixed(0);}

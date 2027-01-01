@@ -7,7 +7,7 @@ print('| view | GL calls | GL triangles | mean diff | clipped white % | near bla
 def tone(im):
     h=im.convert('L').histogram();n=sum(h);w=sum(1 for p in im.resize((160,290)).getdata() if min(p)>=252)/(160*290)
     return 100*w,100*sum(h[:10])/n
-for d in A:
+for d in B:
     for v,m in A[d].items():
         if not isinstance(m,dict) or 'calls' not in m or v not in B.get(d,{}):continue
         n=B[d][v];p=[Image.open(f'{x}/{d}-{v}.png').convert('RGB') for x in (a,b)]

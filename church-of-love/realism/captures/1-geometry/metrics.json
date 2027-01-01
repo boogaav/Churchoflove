@@ -40,10 +40,10 @@
     "ms": null
    },
    "garden": {
-    "calls": 125,
-    "triangles": 745816,
-    "glCalls": 265,
-    "glTriangles": 1369542,
+    "calls": 126,
+    "triangles": 745818,
+    "glCalls": 266,
+    "glTriangles": 1369544,
     "ms": null
    },
    "realism": {
@@ -83,24 +83,24 @@
     "ms": null
    },
    "window": {
-    "calls": 87,
-    "triangles": 80557,
-    "glCalls": 391,
-    "glTriangles": 368555,
+    "calls": 159,
+    "triangles": 112399,
+    "glCalls": 463,
+    "glTriangles": 400397,
     "ms": null
    },
    "wall": {
-    "calls": 93,
-    "triangles": 112348,
-    "glCalls": 1144,
-    "glTriangles": 1538410,
+    "calls": 145,
+    "triangles": 157447,
+    "glCalls": 1196,
+    "glTriangles": 1589245,
     "ms": null
    },
    "gardenclose": {
-    "calls": 33,
-    "triangles": 472024,
-    "glCalls": 173,
-    "glTriangles": 1095750,
+    "calls": 39,
+    "triangles": 472266,
+    "glCalls": 179,
+    "glTriangles": 1095992,
     "ms": null
    }
   },
@@ -142,10 +142,10 @@
     "ms": null
    },
    "garden": {
-    "calls": 113,
-    "triangles": 745332,
-    "glCalls": 253,
-    "glTriangles": 1369058,
+    "calls": 125,
+    "triangles": 745816,
+    "glCalls": 265,
+    "glTriangles": 1369542,
     "ms": null
    },
    "realism": {
@@ -185,24 +185,24 @@
     "ms": null
    },
    "window": {
-    "calls": 64,
-    "triangles": 64557,
-    "glCalls": 368,
-    "glTriangles": 352555,
+    "calls": 149,
+    "triangles": 110569,
+    "glCalls": 453,
+    "glTriangles": 398567,
     "ms": null
    },
    "wall": {
-    "calls": 75,
-    "triangles": 96870,
-    "glCalls": 1126,
-    "glTriangles": 1522932,
+    "calls": 135,
+    "triangles": 147901,
+    "glCalls": 1186,
+    "glTriangles": 1579699,
     "ms": null
    },
    "gardenclose": {
-    "calls": 33,
-    "triangles": 472024,
-    "glCalls": 173,
-    "glTriangles": 1095750,
+    "calls": 39,
+    "triangles": 472266,
+    "glCalls": 179,
+    "glTriangles": 1095992,
     "ms": null
    }
   }
