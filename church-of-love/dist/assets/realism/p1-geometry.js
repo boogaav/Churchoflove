@@ -264,7 +264,11 @@ function buildStone(ctx){const S=ctx.scene,walls=S.children.filter(o=>o.isMesh&&
   {const R=8.6,UP=new T.Vector3(0,1,0),seg=(x0,z0,x1,z1)=>line([new T.Vector3(x0,.75+e,Z_FRONT+z0),new T.Vector3(x1,.75+e,Z_FRONT+z1)],[UP,UP],.004);
     for(let i=0;i<48;i++){const a=-1.5+i/48*3,b=-1.5+(i+1)/48*3;seg(Math.sin(a)*R,Math.cos(a)*R,Math.sin(b)*R,Math.cos(b)*R);}
     const z0=.9,zn=7;for(let k=0;k<=5;k++){const z=z0+k*1.5,w=Math.sqrt(R*R-z*z);if(z<R)seg(-w,z,w,z);for(let x=-7.5+(k%2?.75:0);x<=7.5;x+=1.5){const z1=Math.min(z+1.5,Math.sqrt(Math.max(0,R*R-x*x)));if(z1>z+.1)seg(x,z,x,z1);}}}
-  const jm=new T.MeshStandardMaterial({color:'#6d5538',roughness:.95,transparent:true,opacity:.5,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1,side:T.DoubleSide});jm.name='p1:stoneJoint';const jo=mesh(J.geo(),jm,false);jo.renderOrder=1;
+  const jm=new T.MeshStandardMaterial({color:'#6d5538',roughness:.95,transparent:true,opacity:.5,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1,side:T.DoubleSide});jm.name='p1:stoneJoint';
+  // joints narrower than a pixel break into dashes: fade them out by slant / distance
+  jm.onBeforeCompile=sh=>{sh.fragmentShader=sh.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\n{float d=length(vViewPosition);diffuseColor.a*=smoothstep(0.006,0.022,abs(dot(normalize(vNormal),vViewPosition/d))/d);}');};
+  jm.customProgramCacheKey=()=>'p1joint';
+  const jo=mesh(J.geo(),jm,false);jo.renderOrder=1;
   // steps, nosings and inlay lines drawn together
   const steps=S.children.filter(o=>o.isMesh&&near(o.position.z,Z_FRONT)&&near(o.position.x,0)&&o.position.y<.8&&(o.geometry.type==='CylinderGeometry'&&!o.geometry.parameters.openEnded||o.geometry.type==='TorusGeometry'&&near(o.geometry.parameters.arc,Math.PI*2)));
   const sm=steps.length===9?mergeStatic(S,steps):(warn('steps '+steps.length),null);
