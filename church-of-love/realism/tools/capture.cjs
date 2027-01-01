@@ -41,7 +41,9 @@ if(!process.argv.includes('--worker')){      // parent: deal views to workers, t
     await p.route(u=>u.hostname!=='localhost',r=>r.abort());
     await p.addInitScript(()=>{let q=[],id=0,vt=1000,sd=1;performance.now=()=>vt;Math.random=()=>(sd=(sd*16807)%2147483647)/2147483647;   // stepped clock + fixed seed: identical frames every run
       window.requestAnimationFrame=f=>{q.push(f);return ++id;};
-      window.__step=(dt)=>{vt+=dt||1000/60;const r=q;q=[];r.forEach(f=>f(performance.now()));};});
+      const gl={c:0,t:0},P=WebGL2RenderingContext.prototype;window.__gl=gl;      // real draws, shadow passes included (r128 info.render omits them)
+      for(const [n,ci,ii] of [['drawArrays',2,-1],['drawElements',1,-1],['drawArraysInstanced',2,3],['drawElementsInstanced',1,4]]){const f=P[n];P[n]=function(...a){gl.c++;if(a[0]===4)gl.t+=a[ci]/3*(ii<0?1:a[ii]);return f.apply(this,a);};}
+      window.__step=(dt)=>{vt+=dt||1000/60;gl.c=gl.t=0;const r=q;q=[];r.forEach(f=>f(performance.now()));};});
     const step=n=>p.evaluate(n=>{for(let i=0;i<n;i++)__step();const g=document.getElementById('scene').getContext('webgl2');const x=new Uint8Array(4);g&&g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,x);},n);
     const qs='?gov=0&tier='+res.tier+(arg('rl')!=null?'&rl='+arg('rl'):'');
     await p.goto('http://localhost:'+srv.address().port+'/'+qs,{waitUntil:'load'});
@@ -51,7 +53,7 @@ if(!process.argv.includes('--worker')){      // parent: deal views to workers, t
     for(const v of process.env.CAP_VIEWS.split(',')){const [hash,pose,act]=VIEWS[v];
       await p.evaluate(([h,q])=>{window.__camPose=null;location.hash=h;window.__camPose=q;},[hash,pose]);await step(2);
       if(act==='focus'){await p.evaluate(()=>__pew.garden.focus(0));await p.evaluate(()=>{for(let i=0;i<4;i++)__step(900);});}
-      const m=await p.evaluate(()=>__pew.draw());m.ms=null;
+      const m=await p.evaluate(()=>({...__pew.draw(),glCalls:__gl.c,glTriangles:Math.round(__gl.t)}));m.ms=null;
       if(frames){await step(1);const t=Date.now();await step(frames);m.ms=+((Date.now()-t)/frames).toFixed(0);}
       await step(1);
       const ext=arg('fmt','png');

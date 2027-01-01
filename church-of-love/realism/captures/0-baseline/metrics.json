@@ -7,31 +7,43 @@
    "seat": {
     "calls": 377,
     "triangles": 243587,
+    "glCalls": 2450,
+    "glTriangles": 1914629,
     "ms": null
    },
    "front": {
     "calls": 247,
     "triangles": 155487,
+    "glCalls": 2292,
+    "glTriangles": 1835181,
     "ms": null
    },
    "pews": {
     "calls": 344,
     "triangles": 308857,
+    "glCalls": 2355,
+    "glTriangles": 1957135,
     "ms": null
    },
    "choir": {
     "calls": 148,
     "triangles": 110515,
+    "glCalls": 2227,
+    "glTriangles": 1821625,
     "ms": null
    },
    "windowclose": {
     "calls": 70,
     "triangles": 77501,
+    "glCalls": 977,
+    "glTriangles": 590795,
     "ms": null
    },
    "garden": {
     "calls": 248,
     "triangles": 700196,
+    "glCalls": 614,
+    "glTriangles": 1319074,
     "ms": null
    },
    "realism": {
@@ -43,31 +55,43 @@
    "altar": {
     "calls": 236,
     "triangles": 114537,
+    "glCalls": 2247,
+    "glTriangles": 1762815,
     "ms": null
    },
    "altarclose": {
     "calls": 133,
     "triangles": 75235,
+    "glCalls": 2144,
+    "glTriangles": 1723513,
     "ms": null
    },
    "pewclose": {
     "calls": 113,
     "triangles": 96502,
+    "glCalls": 2124,
+    "glTriangles": 1744780,
     "ms": null
    },
    "window": {
     "calls": 231,
     "triangles": 139759,
+    "glCalls": 1138,
+    "glTriangles": 653053,
     "ms": null
    },
    "wall": {
     "calls": 292,
     "triangles": 155061,
+    "glCalls": 2337,
+    "glTriangles": 1834755,
     "ms": null
    },
    "gardenclose": {
     "calls": 46,
     "triangles": 429306,
+    "glCalls": 412,
+    "glTriangles": 1048184,
     "ms": null
    }
   },
@@ -76,31 +100,43 @@
    "seat": {
     "calls": 372,
     "triangles": 236895,
+    "glCalls": 2444,
+    "glTriangles": 1907889,
     "ms": null
    },
    "front": {
     "calls": 250,
     "triangles": 173315,
+    "glCalls": 2295,
+    "glTriangles": 1853009,
     "ms": null
    },
    "pews": {
     "calls": 270,
     "triangles": 214587,
+    "glCalls": 2281,
+    "glTriangles": 1862865,
     "ms": null
    },
    "choir": {
     "calls": 116,
     "triangles": 87551,
+    "glCalls": 2195,
+    "glTriangles": 1798661,
     "ms": null
    },
    "windowclose": {
     "calls": 62,
     "triangles": 72493,
+    "glCalls": 969,
+    "glTriangles": 585787,
     "ms": null
    },
    "garden": {
     "calls": 215,
     "triangles": 698788,
+    "glCalls": 581,
+    "glTriangles": 1317666,
     "ms": null
    },
    "realism": {
@@ -112,31 +148,43 @@
    "altar": {
     "calls": 237,
     "triangles": 116417,
+    "glCalls": 2248,
+    "glTriangles": 1764695,
     "ms": null
    },
    "altarclose": {
     "calls": 115,
     "triangles": 74143,
+    "glCalls": 2126,
+    "glTriangles": 1722421,
     "ms": null
    },
    "pewclose": {
     "calls": 103,
     "triangles": 91941,
+    "glCalls": 2114,
+    "glTriangles": 1740219,
     "ms": null
    },
    "window": {
     "calls": 201,
     "triangles": 112342,
+    "glCalls": 1108,
+    "glTriangles": 625636,
     "ms": null
    },
    "wall": {
     "calls": 256,
     "triangles": 137306,
+    "glCalls": 2301,
+    "glTriangles": 1817000,
     "ms": null
    },
    "gardenclose": {
     "calls": 44,
     "triangles": 429242,
+    "glCalls": 410,
+    "glTriangles": 1048120,
     "ms": null
    }
   }
