@@ -150,6 +150,11 @@ function buildPews(ctx){const S=ctx.scene,G=S.children.filter(o=>o.isGroup&&near
     return [A.geo(true),B.geo(true)];}
   const clone=(m,name)=>{const c=m.clone();c.onBeforeCompile=m.onBeforeCompile;if(Object.prototype.hasOwnProperty.call(m,'customProgramCacheKey'))c.customProgramCacheKey=m.customProgramCacheKey;c.vertexColors=true;c.name=name;return c;};
   const mA=clone(seat.material,'p1:pewOak'),mB=clone(bk2.material,'p1:pewOakDark'),mK=clone(kneel.material,'p1:kneeler');
+  // The chapel's oak texture has small ring-shaped knots that read as ripples on long rails. Average it along the grain:
+  // long fibres survive, rings dissolve. The original texture is not touched.
+  {const o=mA.map,im=o.image,w=im.width,h=im.height,c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');
+    for(let i=0;i<24;i++){const x=Math.round((i-12)*3.5);g.globalAlpha=1/(i+1);g.drawImage(im,x,0);g.drawImage(im,x<0?x+w:x-w,0);}
+    const t=new T.CanvasTexture(c);t.wrapS=o.wrapS;t.wrapT=o.wrapT;t.repeat.copy(o.repeat);t.offset.copy(o.offset);t.anisotropy=o.anisotropy;if(mB.map===o)mB.map=t;mA.map=t;}
   const K=new Buf();bar(K,{x0:-4.5,x1:4.5,cy:.15,cz:-.62,h:.1,d:.24,r:[.04,.012,.012,.04],seg:3,cap:1,tone:(x,p)=>p.ny>.5?1.06:p.ny<-.5?.7:.92});
   const HI=make(true),LO=make(false),root=new T.Group();root.name='p1-pews';const sph=new T.Sphere(new T.Vector3(0,.6,14.6),33);
   const inst=(g,m,cast)=>{const o=new T.InstancedMesh(g,m,30);g.boundingSphere=sph;o.castShadow=cast;o.receiveShadow=true;o.raycast=NO;o.instanceMatrix.setUsage(T.DynamicDrawUsage);o.instanceColor=new T.InstancedBufferAttribute(new Float32Array(90).fill(1),3);root.add(o);return o;};
