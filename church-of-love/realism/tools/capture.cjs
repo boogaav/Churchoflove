@@ -14,9 +14,10 @@ const VIEWS={seat:['',null],altar:['altar',null],front:['front',null],
   pews:['aisle',[0,1.75,7.5,-5.2,.75,1.2,50]],pewclose:['aisle',[-.35,1.2,-3.6,-1.9,.7,-5.2,45]],
   choir:['front',[3.4,2.7,-12.6,-2.9,1.9,-24,52]],
   window:['left',null],windowclose:['left',[-10.5,9,8,-18,9.5,3,40]],wall:['wall',null],
-  garden:['garden',null],gardenclose:['garden',null,'focus']};
+  garden:['garden',null],gardenclose:['garden',null,'focus'],
+  rack:['aisle',[-13.2,2,3,-17.1,1.35,3,45]]};
 const TYPES={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
-const views=arg('views',Object.keys(VIEWS).join(',')).split(','),devs=arg('device','desktop,mobile').split(','),JOBS=+arg('jobs',4);
+const views=arg('views',Object.keys(VIEWS).filter(v=>v!=='rack').join(',')).split(','),devs=arg('device','desktop,mobile').split(','),JOBS=+arg('jobs',4);
 if(!process.argv.includes('--worker')){      // parent: deal views to workers, then merge their metrics
   fs.mkdirSync(OUT,{recursive:true});const per=Math.max(1,Math.floor(JOBS/devs.length)),runs=[];
   devs.forEach(d=>{for(let k=0;k<per;k++){const vs=views.filter((_,i)=>i%per===k);if(vs.length)runs.push([d,vs,k]);}});
