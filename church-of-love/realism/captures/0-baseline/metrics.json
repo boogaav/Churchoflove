@@ -1,0 +1,144 @@
+{
+ "rl": "0",
+ "tier": "high",
+ "views": {
+  "desktop": {
+   "errors": [],
+   "seat": {
+    "calls": 377,
+    "triangles": 243587,
+    "ms": null
+   },
+   "front": {
+    "calls": 247,
+    "triangles": 155487,
+    "ms": null
+   },
+   "pews": {
+    "calls": 344,
+    "triangles": 308857,
+    "ms": null
+   },
+   "choir": {
+    "calls": 148,
+    "triangles": 110515,
+    "ms": null
+   },
+   "windowclose": {
+    "calls": 70,
+    "triangles": 77501,
+    "ms": null
+   },
+   "garden": {
+    "calls": 248,
+    "triangles": 700196,
+    "ms": null
+   },
+   "realism": {
+    "tier": "high",
+    "started": false,
+    "passes": [],
+    "log": []
+   },
+   "altar": {
+    "calls": 236,
+    "triangles": 114537,
+    "ms": null
+   },
+   "altarclose": {
+    "calls": 133,
+    "triangles": 75235,
+    "ms": null
+   },
+   "pewclose": {
+    "calls": 113,
+    "triangles": 96502,
+    "ms": null
+   },
+   "window": {
+    "calls": 231,
+    "triangles": 139759,
+    "ms": null
+   },
+   "wall": {
+    "calls": 292,
+    "triangles": 155061,
+    "ms": null
+   },
+   "gardenclose": {
+    "calls": 46,
+    "triangles": 429306,
+    "ms": null
+   }
+  },
+  "mobile": {
+   "errors": [],
+   "seat": {
+    "calls": 372,
+    "triangles": 236895,
+    "ms": null
+   },
+   "front": {
+    "calls": 250,
+    "triangles": 173315,
+    "ms": null
+   },
+   "pews": {
+    "calls": 270,
+    "triangles": 214587,
+    "ms": null
+   },
+   "choir": {
+    "calls": 116,
+    "triangles": 87551,
+    "ms": null
+   },
+   "windowclose": {
+    "calls": 62,
+    "triangles": 72493,
+    "ms": null
+   },
+   "garden": {
+    "calls": 215,
+    "triangles": 698788,
+    "ms": null
+   },
+   "realism": {
+    "tier": "high",
+    "started": false,
+    "passes": [],
+    "log": []
+   },
+   "altar": {
+    "calls": 237,
+    "triangles": 116417,
+    "ms": null
+   },
+   "altarclose": {
+    "calls": 115,
+    "triangles": 74143,
+    "ms": null
+   },
+   "pewclose": {
+    "calls": 103,
+    "triangles": 91941,
+    "ms": null
+   },
+   "window": {
+    "calls": 201,
+    "triangles": 112342,
+    "ms": null
+   },
+   "wall": {
+    "calls": 256,
+    "triangles": 137306,
+    "ms": null
+   },
+   "gardenclose": {
+    "calls": 44,
+    "triangles": 429242,
+    "ms": null
+   }
+  }
+ }
+}
