@@ -20,7 +20,7 @@ async function run(b,rl,mob,port){
   await p.route(u=>u.hostname!=='localhost',r=>r.abort());
   await p.addInitScript(()=>{let q=[],id=0,vt=1000,sd=1;performance.now=()=>vt;Math.random=()=>(sd=(sd*16807)%2147483647)/2147483647;
     window.requestAnimationFrame=f=>{q.push(f);return ++id;};window.__step=dt=>{vt+=dt||16.67;const r=q;q=[];r.forEach(f=>f(vt));};try{localStorage.setItem('church.analytics','denied');}catch(e){}});
-  await p.goto('http://localhost:'+port+'/?gov=0&audit=1&tier=high'+(rl==null?'':'&rl='+rl),{waitUntil:'load'});await p.waitForFunction(()=>document.getElementById('loading').hidden,null,{timeout:120000});
+  await p.goto('http://localhost:'+port+'/?gov=0&audit=1&tier=high'+(rl==null?'':'&rl='+rl),{waitUntil:'load',timeout:100000});await p.waitForFunction(()=>document.getElementById('loading').hidden,null,{timeout:120000});
   // small canvas for speed is not used: resizing would change framing. Only two frames are drawn per view.
   let k=0;for(const v of VIEWS){await p.evaluate(h=>{location.hash=h;},v);await p.waitForTimeout(40);
     out.views[(v||'seat')+k++]=await p.evaluate(()=>{__step();__step();const x=__realism.ctx(),r=n=>+n.toFixed(4);let h=0;const vis=[];

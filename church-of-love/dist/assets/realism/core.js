@@ -12,6 +12,7 @@
   const R=window.__realism={log,tier,
     register(id,pass){if(only!==null&&!only.includes(id.slice(1)))return;passes.push(Object.assign({id,on:true},pass));},
     status:()=>({tier,started,passes:passes.map(p=>({id:p.id,on:p.on,ok:!!p.ok,degraded:!!p.degraded}))}),
+    settle(){passes.forEach(p=>{if(p.on&&p.ok&&p.settle)p.settle(ctx);});},     // review tools only: finish gradual start-up work now
     ctx:()=>ctx};
   if(only==='0')return;
 

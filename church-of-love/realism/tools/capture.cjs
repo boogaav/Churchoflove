@@ -46,10 +46,11 @@ if(!process.argv.includes('--worker')){      // parent: deal views to workers, t
       window.__step=(dt)=>{vt+=dt||1000/60;gl.c=gl.t=0;const r=q;q=[];r.forEach(f=>f(performance.now()));};});
     const step=n=>p.evaluate(n=>{for(let i=0;i<n;i++)__step();const g=document.getElementById('scene').getContext('webgl2');const x=new Uint8Array(4);g&&g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,x);},n);
     const qs='?gov=0&tier='+res.tier+(arg('rl')!=null?'&rl='+arg('rl'):'');
-    await p.goto('http://localhost:'+srv.address().port+'/'+qs,{waitUntil:'load'});
+    await p.goto('http://localhost:'+srv.address().port+'/'+qs,{waitUntil:'load',timeout:100000});
     // the chapel column is a 430 px phone frame on desktop; that framing is part of the locked layout
     await p.waitForFunction(()=>document.getElementById('loading').hidden,null,{timeout:180000});await p.waitForTimeout(800);
     if(!process.argv.includes('--ui'))await p.addStyleTag({content:'#app>*:not(#scene),body>*:not(#app){visibility:hidden!important}#app>*:not(#scene) *{visibility:hidden!important}'});
+    await step(1);await p.evaluate(()=>window.__realism&&__realism.settle&&__realism.ctx()&&__realism.settle());
     for(const v of process.env.CAP_VIEWS.split(',')){const [hash,pose,act]=VIEWS[v];
       await p.evaluate(([h,q])=>{window.__camPose=null;location.hash=h;window.__camPose=q;},[hash,pose]);
       if(!pose){await p.evaluate(()=>{document.getElementById('app').style.height='90%';});await p.waitForTimeout(120);await p.evaluate(()=>{document.getElementById('app').style.height='';});await p.waitForTimeout(120);}   // a posed view leaves its lens behind; a resize makes the app set its own again
