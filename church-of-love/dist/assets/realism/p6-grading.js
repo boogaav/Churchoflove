@@ -17,7 +17,7 @@ window.__realism.register('p6',{cost:0,
 	{ float l = max( color.r, max( color.g, color.b ) ); color *= l > 1.6 ? ( 1.6 + ( l - 1.6 ) / ( 1.0 + 0.3 * ( l - 1.6 ) ) ) / l : 1.0; }`
       +src.slice(p+a.length,e)+`
 	color = max( color, vec3( 0.0 ) );
-	color = mix( color, 0.80 + 0.10 * ( 1.0 - exp( - ( color - 0.80 ) / 0.10 ) ), step( 0.80, color ) );
+	{ float h = max( color.r, max( color.g, color.b ) ); if ( h > 0.80 ) color *= ( 0.80 + 0.10 * ( 1.0 - exp( - ( h - 0.80 ) / 0.10 ) ) ) / h; }   // all channels together, or sunlit wood turns yellow
 	{ float g = dot( color, vec3( 0.3, 0.59, 0.11 ) ), m = 4.0 * g * ( 1.0 - g );
 	  color = mix( vec3( g ), color, 1.0 + 0.05 * m ) * mix( vec3( 1.0 ), vec3( 1.005, 1.0, 0.988 ), 0.35 + 0.65 * m );
 	  color = mix( color, g * vec3( 1.0, 0.99, 0.96 ), 0.8 * smoothstep( 0.80, 0.90, g ) );          // bright stone goes ivory, not lemon
