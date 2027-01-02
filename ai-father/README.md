@@ -44,6 +44,7 @@ flowchart LR
 ## Before the first post
 
 - [x] Redesign his hands and sleeves for close-ups, and add mouth and blink movement
+- [x] First reel rendered, without sound: [assets/reel-05-silent.mp4](assets/reel-05-silent.mp4)
 - [ ] Pick the voice. The app's live mode already uses ElevenLabs
 - [ ] Find a Catholic reviewer (priest, deacon or catechist)
 - [ ] In the app, the confession room header says "Father Gabriel – AI priest" while another screen says "not an ordained priest". Change the header to "AI guide"
