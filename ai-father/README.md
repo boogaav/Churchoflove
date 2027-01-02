@@ -31,18 +31,19 @@ flowchart LR
 | [REFERENCE.md](REFERENCE.md) | The AI monk with 2.5M+ followers: what to copy, what to avoid |
 | [SCRIPTS.md](SCRIPTS.md) | The reel format and the first 10 scripts |
 | [plan.html](plan.html) | Visual plan with a growth calculator |
-| `assets/` | Portraits rendered from the 3D scene |
+| [studio/](studio/README.md) | Renders a script into a vertical video |
+| `assets/` | Portraits and finished reels |
 
 ## Decisions so far
 
-1. **Use Father Gabriel, not a new character.** The reel and the product share one face, so a follower already knows who is waiting in the chapel.
+1. **Father Gabriel is the influencer** (confirmed 2 January 2027). The reel and the product share one face, so a follower already knows who is waiting in the chapel.
 2. **Stay animated, never photorealistic.** It is harder to mistake for a real priest, and nobody else can render your chapel.
 3. **Say "AI" everywhere.** Bio, first pinned post and the platform label on every post.
 4. **A person approves every script** before it is published.
 
 ## Before the first post
 
-- [ ] Redesign his hands and sleeves for close-ups, and add mouth and blink movement
+- [x] Redesign his hands and sleeves for close-ups, and add mouth and blink movement
 - [ ] Pick the voice. The app's live mode already uses ElevenLabs
 - [ ] Find a Catholic reviewer (priest, deacon or catechist)
 - [ ] In the app, the confession room header says "Father Gabriel – AI priest" while another screen says "not an ordained priest". Change the header to "AI guide"
